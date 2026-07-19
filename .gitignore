@@ -1,0 +1,13 @@
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Node (if the clean template uses a build step later)
+node_modules/
+dist/
+.cache/
+
+# Local tooling
+.gstack/
+.claude/settings.local.json
